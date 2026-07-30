@@ -1,27 +1,24 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme-pref="auto">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DevBroken — Enlaces</title>
-<meta name="description" content="Enlaces de DevBroken: organización en GitHub, perfil, servidor de Discord, demos en vivo y repositorios de PHPost y ZCode.">
+<meta name="description" content="El código roto también se enseña. Enlaces de DevBroken: organización, perfil, comunidad, demos en vivo y repositorios.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Joel Miguel Valente">
-<link rel="canonical" href="https://github.com/DevBroken">
+<link rel="canonical" href="https://devbroken.dev">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="DevBroken — Enlaces">
-<meta property="og:description" content="Organización, perfil, comunidad, demos en vivo y repositorios de DevBroken.">
-<meta property="og:url" content="https://github.com/DevBroken">
+<meta property="og:description" content="El código roto también se enseña. Organización, perfil, comunidad, demos en vivo y repositorios de DevBroken.">
+<meta property="og:url" content="https://devbroken.dev">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="DevBroken — Enlaces">
-<meta name="twitter:description" content="Organización, perfil, comunidad, demos en vivo y repositorios de DevBroken.">
-<meta name="theme-color" content="#1a120c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a120c'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23c1663f' text-anchor='middle'%3EDb%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="./theme-mode.js"></script>
+<meta name="twitter:description" content="El código roto también se enseña. Organización, perfil, comunidad, demos en vivo y repositorios de DevBroken.">
+<meta name="theme-color" content="#0c0a09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0a09'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23c47a3a' text-anchor='middle'%3EDb%3C/text%3E%3C/svg%3E">
+<script src="./assets/js/theme-mode.js"></script>
 <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -44,47 +41,50 @@
     }
 }
 </script>
-<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./assets/css/styles.css">
 </head>
 <body>
     <a class="skip-link" href="#main">Saltar al contenido principal</a>
     <div class="wrap">
-        <header class="site-header">
-            <span class="brand">DevBroken</span>
-            <div class="theme-switch" role="group" aria-label="Preferencia de tema">
-                <button type="button" data-theme-btn="auto" aria-pressed="false">Auto</button>
-                <button type="button" data-theme-btn="light" aria-pressed="false">Claro</button>
-                <button type="button" data-theme-btn="dimmer" aria-pressed="false">Tenue</button>
-                <button type="button" data-theme-btn="dark" aria-pressed="false">Oscuro</button>
+        <header class="site-header" id="site-header">
+            <span class="brand"><span class="brand-accent">Dev</span>Broken</span>
+            <div class="theme-toggle" role="group" aria-label="Preferencia de tema">
+                <button type="button" data-theme-btn="auto" aria-pressed="true" aria-label="Tema automático">Auto</button>
+                <button type="button" data-theme-btn="light" aria-pressed="false" aria-label="Tema claro">Claro</button>
+                <button type="button" data-theme-btn="dark" aria-pressed="false" aria-label="Tema oscuro">Oscuro</button>
             </div>
+            <div class="sr-only" role="status" aria-live="polite" id="theme-announce"></div>
         </header>
         <main id="main">
-            <div class="hero">
+            <div class="hero" id="hero">
                 <span class="eyebrow">DevBroken — enlaces</span>
-                <h1>Cosas rotas, <em>reparadas en público.</em></h1>
+                <h1>El código roto <em>también se enseña.</em></h1>
                 <p class="tagline">Organización, proyectos de código abierto y la comunidad detrás de ellos.</p>
             </div>
+            <hr class="separator" id="separator" aria-hidden="true">
             <section class="group" aria-labelledby="h-identidad">
                 <h2 id="h-identidad">Identidad</h2>
                 <ul class="links">
                     <li>
-                        <a class="link-row" style="--row-accent: var(--accent-clay);" href="https://github.com/DevBroken" target="_blank" rel="noopener noreferrer">
+                        <a class="link-row" href="https://github.com/DevBroken" target="_blank" rel="noopener noreferrer" aria-label="Organización DevBroken en GitHub">
                             <span class="status-dot" aria-hidden="true"></span>
                             <span class="link-body">
                                 <span class="link-title">Organización DevBroken</span>
-                                <span class="link-meta">perfil de GitHub · github.com/DevBroken</span>
+                                <span class="link-desc">Comunidad de código abierto</span>
+                                <span class="link-meta">github.com/DevBroken</span>
                             </span>
-                            <span class="link-arrow" aria-hidden="true">→</span>
+                            <svg class="link-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
                         </a>
                     </li>
                     <li>
-                        <a class="link-row" style="--row-accent: var(--accent-clay);" href="https://github.com/joelmieguelvalente" target="_blank" rel="noopener noreferrer">
+                        <a class="link-row" href="https://github.com/joelmieguelvalente" target="_blank" rel="noopener noreferrer" aria-label="Perfil personal de Joel en GitHub">
                             <span class="status-dot" aria-hidden="true"></span>
                             <span class="link-body">
                                 <span class="link-title">Perfil personal</span>
-                                <span class="link-meta">perfil de GitHub · github.com/joelmieguelvalente</span>
+                                <span class="link-desc">Proyectos y contribuciones</span>
+                                <span class="link-meta">github.com/joelmieguelvalente</span>
                             </span>
-                            <span class="link-arrow" aria-hidden="true">→</span>
+                            <svg class="link-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
                         </a>
                     </li>
                 </ul>
@@ -93,13 +93,14 @@
                 <h2 id="h-comunidad">Comunidad</h2>
                 <ul class="links">
                     <li>
-                        <a class="link-row" style="--row-accent: var(--accent-plum);" href="https://discord.gg/StWZtrt2DE" target="_blank" rel="noopener noreferrer">
+                        <a class="link-row" href="https://discord.gg/StWZtrt2DE" target="_blank" rel="noopener noreferrer" aria-label="Unirse al servidor de Discord de DevBroken">
                             <span class="status-dot" aria-hidden="true"></span>
                             <span class="link-body">
                                 <span class="link-title">Servidor de Discord</span>
-                                <span class="link-meta">comunidad abierta · discord.gg/StWZtrt2DE</span>
+                                <span class="link-desc">Únete a la conversación</span>
+                                <span class="link-meta">discord.gg/StWZtrt2DE</span>
                             </span>
-                            <span class="link-arrow" aria-hidden="true">→</span>
+                            <svg class="link-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
                         </a>
                     </li>
                 </ul>
@@ -108,23 +109,25 @@
                 <h2 id="h-demos">Demos en vivo</h2>
                 <ul class="links">
                     <li>
-                        <a class="link-row" style="--row-accent: var(--accent-sage);" href="https://phpost.infinityfreeapp.com/" target="_blank" rel="noopener noreferrer">
+                        <a class="link-row" href="https://phpost.infinityfreeapp.com/" target="_blank" rel="noopener noreferrer" aria-label="PHPost demo en vivo">
                             <span class="status-dot" aria-hidden="true"></span>
                             <span class="link-body">
                                 <span class="link-title">PHPost</span>
-                                <span class="link-meta">en línea · phpost.infinityfreeapp.com</span>
+                                <span class="link-desc">Sistema de publicaciones en PHP</span>
+                                <span class="link-meta">phpost.infinityfreeapp.com</span>
                             </span>
-                            <span class="link-arrow" aria-hidden="true">→</span>
+                            <svg class="link-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
                         </a>
                     </li>
                     <li>
-                        <a class="link-row" style="--row-accent: var(--accent-sage);" href="https://cerberusv4.rf.gd/" target="_blank" rel="noopener noreferrer">
+                        <a class="link-row" href="https://cerberusv4.rf.gd/" target="_blank" rel="noopener noreferrer" aria-label="Cerberus panel de administración demo en vivo">
                             <span class="status-dot" aria-hidden="true"></span>
                             <span class="link-body">
                                 <span class="link-title">Cerberus</span>
-                                <span class="link-meta">en línea · cerberusv4.rf.gd</span>
+                                <span class="link-desc">Panel de administración v4</span>
+                                <span class="link-meta">cerberusv4.rf.gd</span>
                             </span>
-                            <span class="link-arrow" aria-hidden="true">→</span>
+                            <svg class="link-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
                         </a>
                     </li>
                 </ul>
@@ -133,33 +136,40 @@
                 <h2 id="h-repos">Repositorios</h2>
                 <ul class="links">
                     <li>
-                        <a class="link-row" style="--row-accent: var(--accent-gold);" href="https://github.com/DevBroken/PHPost" target="_blank" rel="noopener noreferrer">
+                        <a class="link-row" href="https://github.com/DevBroken/PHPost" target="_blank" rel="noopener noreferrer" aria-label="PHPost código fuente en GitHub">
                             <span class="status-dot" aria-hidden="true"></span>
                             <span class="link-body">
                                 <span class="link-title">PHPost — código fuente</span>
-                                <span class="link-meta">código abierto · github.com/DevBroken/PHPost</span>
+                                <span class="link-desc">Repositorio open source</span>
+                                <span class="link-meta">github.com/DevBroken/PHPost</span>
                             </span>
-                            <span class="link-arrow" aria-hidden="true">→</span>
+                            <svg class="link-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
                         </a>
                     </li>
                     <li>
-                        <a class="link-row" style="--row-accent: var(--accent-gold);" href="https://github.com/DevBroken/ZCodeV4" target="_blank" rel="noopener noreferrer">
+                        <a class="link-row" href="https://github.com/DevBroken/ZCodeV4" target="_blank" rel="noopener noreferrer" aria-label="ZCode código fuente en GitHub">
                             <span class="status-dot" aria-hidden="true"></span>
                             <span class="link-body">
                                 <span class="link-title">ZCode — código fuente</span>
-                                <span class="link-meta">código abierto · github.com/DevBroken/ZCodeV4</span>
+                                <span class="link-desc">Framework de código abierto</span>
+                                <span class="link-meta">github.com/DevBroken/ZCodeV4</span>
                             </span>
-                            <span class="link-arrow" aria-hidden="true">→</span>
+                            <svg class="link-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
                         </a>
                     </li>
                 </ul>
             </section>
         </main>
-        <footer>
-            <span>© <span id="year">2026</span> DevBroken</span>
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <span class="footer-copy">© <span id="year">2026</span> <a href="https://github.com/DevBroken" aria-label="DevBroken en GitHub"><span class="brand-accent">Dev</span>Broken</a> · Joel Miguel Valente</span>
+                <ul class="footer-links">
+                    <li><a href="https://github.com/joelmieguelvalente" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Joel">GitHub</a></li>
+                    <li><a href="https://discord.gg/StWZtrt2DE" target="_blank" rel="noopener noreferrer" aria-label="Discord de DevBroken">Discord</a></li>
+                </ul>
+            </div>
         </footer>
-        <p class="back-top"><a href="#main">↑ volver arriba</a></p>
     </div>
-    <script src="./script.js"></script>
+    <script src="./assets/js/script.js"></script>
 </body>
 </html>
