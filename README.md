@@ -21,8 +21,8 @@ Sitio personal de enlaces — un laboratorio donde el código abierto se constru
 No hay build, no hay dependencias. Solo abrir `index.html` en el navegador.
 
 ```bash
-git clone https://github.com/DevBroken/LinkTreeDevBroken.git
-cd LinkTreeDevBroken
+git clone https://github.com/DevBroken/LinkNest.git
+cd LinkNest
 # Abrir index.html
 ```
 
