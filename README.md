@@ -6,12 +6,12 @@ Sitio personal de enlaces — un laboratorio donde el código abierto se constru
 
 ## Enlaces
 
-- [Sitio web](https://devbroken.dev)
 - [GitHub](https://github.com/DevBroken)
 - [Discord](https://discord.gg/StWZtrt2DE)
 
 ## Proyectos
 
+- **BigBang** — Sistema de publicaciones en PHP
 - **PHPost** — Sistema de publicaciones en PHP
 - **Cerberus** — Panel de administración v4
 - **ZCode** — Framework de código abierto
@@ -19,12 +19,6 @@ Sitio personal de enlaces — un laboratorio donde el código abierto se constru
 ## Desarrollo
 
 No hay build, no hay dependencias. Solo abrir `index.html` en el navegador.
-
-```bash
-git clone https://github.com/DevBroken/LinkNest.git
-cd LinkNest
-# Abrir index.html
-```
 
 ## Estructura
 
